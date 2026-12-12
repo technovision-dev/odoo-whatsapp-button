@@ -45,7 +45,7 @@ on its own; it is not a trial of that one.
     "support": "info@technovision.dev",
     # OPL-1 from 9 Oct 2026, when the module became paid. Versions published
     # before that stay LGPL-3 for whoever already has them.
-    "price": 20.00,
+    "price": 10.00,
     "currency": "USD",
     "license": "OPL-1",
     "images": ["static/description/banner.png"],
