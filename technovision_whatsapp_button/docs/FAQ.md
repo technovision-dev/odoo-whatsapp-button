@@ -24,9 +24,9 @@ No. The link is built in Python and followed by the browser when somebody
 clicks. Odoo makes no outbound connection.
 
 **Is it a trial?**
-No. It is $20, one-time, on the Odoo Apps Store, and complete on its own. It is
+No. It is free on the Odoo Apps Store and complete on its own. It is
 the smallest end of a larger suite, not a demo of one.
 
 **What licence is it under?**
-OPL-1 from 9 October 2026, like the other TechnoVision modules. Versions
-published before that date remain LGPL-3.
+LGPL-3. Copies of version 19.0.1.0.7 obtained while it was sold under OPL-1
+keep the terms they were bought on.
