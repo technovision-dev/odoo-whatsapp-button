@@ -3,6 +3,11 @@
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 the version numbering is Odoo's own.
 
+## [18.0.1.0.7] - 2026-12-27
+
+### Changed
+- Free again, under LGPL-3.
+
 ## [9 October 2026]
 
 ### Changed

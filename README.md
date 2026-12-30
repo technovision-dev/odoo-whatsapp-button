@@ -3,7 +3,7 @@
 A WhatsApp button on the contact form that opens the chat with the number
 already correct.
 
-**$20 on the Odoo Apps Store. No account, no API key, no configuration, and no
+**Free on the Odoo Apps Store. No account, no API key, no configuration, and no
 outbound connection from Odoo.**
 
 | | |
@@ -11,7 +11,7 @@ outbound connection from Odoo.**
 | **Technical name** | `technovision_whatsapp_button` |
 | **Odoo** | 18.0, Community or Enterprise |
 | **Depends on** | `base` only |
-| **Licence** | OPL-1 (versions before 9 Oct 2026: LGPL-3) |
+| **Licence** | LGPL-3 |
 | **Tests** | 18, all passing on Odoo 18 |
 | **Maintainer** | [TechnoVision](https://technovision.dev) |
 
@@ -94,7 +94,7 @@ Issues welcome: email info@technovision.dev or open one here.
 
 ## Licence
 
-Odoo Proprietary License v1.0 (OPL-1) from 9 October 2026; full text in [LICENSE](LICENSE).
+GNU Lesser General Public License v3 (LGPL-3); full text in [LICENSE](LICENSE).
 Versions published before that date remain under LGPL-3.
 
 Copyright 2026 TechnoVision.

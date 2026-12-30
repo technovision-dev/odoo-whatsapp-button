@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     "name": "WhatsApp Button for Contacts",
-    "version": "18.0.1.0.6",
+    "version": "18.0.1.0.7",
     "category": "Productivity",
     "summary": "WhatsApp button for Odoo contacts: open a WhatsApp chat "
                "from any contact or customer with the number already formatted. "
@@ -43,11 +43,9 @@ on its own; it is not a trial of that one.
     "maintainer": "TechnoVision",
     "website": "https://technovision.dev",
     "support": "info@technovision.dev",
-    # OPL-1 from 9 Oct 2026, when the module became paid. Versions published
-    # before that stay LGPL-3 for whoever already has them.
-    "price": 10.00,
+    "price": 0.00,
     "currency": "USD",
-    "license": "OPL-1",
+    "license": "LGPL-3",
     "images": ["static/description/banner.png"],
     "icon": "static/description/icon.png",
     # base_setup provides res_config_settings_view_form, which the About

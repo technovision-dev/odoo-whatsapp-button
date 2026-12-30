@@ -2,7 +2,7 @@
 
 **info@technovision.dev**
 
-Support is included in the price. If the button does not behave as its page
+Email support for defects is free. If the button does not behave as its page
 describes, email us with your Odoo version, edition and hosting.
 
 Include the number as it appears on the contact, the contact's country, and

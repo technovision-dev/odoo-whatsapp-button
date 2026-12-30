@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Copyright 2026 TechnoVision · License OPL-1 -->
+<!-- Copyright 2026 TechnoVision · License LGPL-3 -->
 <odoo>
 
     <!--
@@ -89,7 +89,7 @@
                                         </tr>
                                         <tr>
                                             <td>Price</td>
-                                            <td>$20, one-time</td>
+                                            <td>Free</td>
                                             <td>See its listing</td>
                                         </tr>
                                     </tbody>

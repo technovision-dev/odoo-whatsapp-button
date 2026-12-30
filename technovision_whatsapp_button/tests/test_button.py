@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # Copyright 2026 TechnoVision
-# License OPL-1 (see LICENSE file for full licensing details).
+# License LGPL-3 (see LICENSE file for full licensing details).
 """The number handling, which is the whole module.
 
 This is often the first module a prospective buyer installs, so it is the
